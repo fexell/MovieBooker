@@ -8,7 +8,7 @@ namespace MovieBooker {
     internal class Menu {
         static Dictionary<int, MenuItem> MenuItems = new() {
             { 1, new MenuItem( "List Movies", () => Movies.ListMovies( Movies.movieTitles, Movies.movieTimes, Movies.basePrices ) ) },
-            { 2, new MenuItem( "Select Movie", () => Movies.SelectMovieAndTickets(
+            { 2, new MenuItem( "Select Movie", () => Movies.BuyMovieTickets(
                 Movies.movieTitles,
                 Movies.movieTimes,
                 Movies.basePrices,

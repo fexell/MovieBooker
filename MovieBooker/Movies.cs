@@ -43,7 +43,7 @@ namespace MovieBooker {
         }
 
         // Select the movie and the amount of tickets
-        public static void SelectMovieAndTickets(
+        public static void BuyMovieTickets(
             string[] movies,
             string[] times,
             double[] basePrices,
