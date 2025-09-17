@@ -13,9 +13,9 @@ namespace MovieBooker {
         const string CURRENCY = "SEK";
 
         // Set the movie titles, times and base prices
-        public static string[] movieTitles = { "Inception", "The Matrix", "Interstellar" };
-        public static string[] movieTimes = { "10:00", "14:00", "18:00" };
-        public static double[] basePrices = { 120.0, 140.0, 150.0 };
+        public static string[] movieTitles = { "Inception", "The Matrix", "Interstellar", "The Dark Knight" };
+        public static string[] movieTimes = { "10:00", "14:00", "18:00", "22:00" };
+        public static double[] basePrices = { 120.0, 140.0, 150.0, 130.0 };
 
         // Set the selected movie index, time, ticket count, and student discount boolean
         public static int selectedMovieIndex = -1;
@@ -134,7 +134,7 @@ namespace MovieBooker {
 
             // If the user has not selected a movie or ticket count
             if ( selectedMovieIndex == -1 || ticketCount <= 0 ) {
-                Console.WriteLine( "No valid booking found! Please select a movie and tickets first." );
+                Console.WriteLine( "\nNo valid booking found! Please select a movie and tickets first.\n" );
                 return;
             }
 
